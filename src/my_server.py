@@ -70,7 +70,7 @@ class MyServer(BaseHTTPRequestHandler):
         html_page = head + "\n" + html_content
         return html_page
 
-    def do_get(self) -> None:
+    def do_GET(self) -> None:
         """
         Метод выполняет get запрос
         :return: None
